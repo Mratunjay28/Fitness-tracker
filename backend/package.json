@@ -1,0 +1,16 @@
+{
+  "name": "fitai-backend",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.1.4",
+    "express": "^5.2.1",
+    "mongodb": "^5.8.0"
+  }
+}
